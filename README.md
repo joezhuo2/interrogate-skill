@@ -1,5 +1,8 @@
 <h1 align="center">interrogate</h1>
 
+> [!IMPORTANT]
+> Moved to [joezhuo2/skills](https://github.com/joezhuo2/skills/tree/main/interrogate). This repo is archived and gets no updates.
+
 <p align="center">
   <a href="https://www.npmjs.com/package/interrogate-skill"><img src="https://img.shields.io/npm/v/interrogate-skill?logo=npm&color=orange" alt="npm version"></a>
   <a href="https://www.npmjs.com/package/interrogate-skill"><img src="https://img.shields.io/npm/dt/interrogate-skill?logo=npm&color=blue" alt="npm downloads"></a>
